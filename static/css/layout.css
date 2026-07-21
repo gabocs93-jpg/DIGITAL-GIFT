@@ -1,0 +1,343 @@
+/*=====================================================
+DIGITAL GIFT PRO
+layout.css
+=====================================================*/
+
+
+/*=====================================================
+CONTAINER
+=====================================================*/
+
+.container{
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:auto;
+
+}
+
+
+/*=====================================================
+SECCIONES
+=====================================================*/
+
+section{
+
+    position:relative;
+
+    width:100%;
+
+    padding:100px 0;
+
+}
+
+section h2{
+
+    text-align:center;
+
+    font-size:2.8rem;
+
+    margin-bottom:60px;
+
+    color:var(--primary);
+
+    font-family:'Great Vibes',cursive;
+
+}
+
+
+/*=====================================================
+HERO
+=====================================================*/
+
+#hero{
+
+    position:relative;
+
+    width:100%;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    overflow:hidden;
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+
+}
+
+.overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:rgba(0,0,0,.45);
+
+}
+
+.hero-content{
+
+    position:relative;
+
+    z-index:2;
+
+    width:90%;
+
+    max-width:900px;
+
+    color:white;
+
+}
+
+.hero-content h1{
+
+    font-size:4rem;
+
+    margin-bottom:20px;
+
+    font-family:'Great Vibes',cursive;
+
+}
+
+.hero-content p{
+
+    font-size:1.3rem;
+
+    margin-bottom:40px;
+
+}
+
+
+/*=====================================================
+LETTER
+=====================================================*/
+
+#letter{
+
+    background:white;
+
+}
+
+#giftMessage{
+
+    max-width:850px;
+
+    margin:auto;
+
+    font-size:1.2rem;
+
+    line-height:2;
+
+    text-align:center;
+
+    white-space:pre-line;
+
+}
+
+
+/*=====================================================
+GALERÍA
+=====================================================*/
+
+#gallery{
+
+    background:var(--background);
+
+}
+
+#galleryGrid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+    gap:25px;
+
+}
+
+
+/*=====================================================
+TIMELINE
+=====================================================*/
+
+#timeline{
+
+    background:white;
+
+}
+
+#timelineContainer{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:30px;
+
+}
+
+
+/*=====================================================
+CONTADOR
+=====================================================*/
+
+#counter{
+
+    background:var(--background);
+
+}
+
+#countdown{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    gap:25px;
+
+}
+
+
+/*=====================================================
+VIDEO
+=====================================================*/
+
+#videoSection{
+
+    background:white;
+
+}
+
+#giftVideo{
+
+    width:100%;
+
+    border-radius:var(--radius);
+
+}
+
+
+/*=====================================================
+FINAL
+=====================================================*/
+
+#ending{
+
+    text-align:center;
+
+    color:white;
+
+    background:linear-gradient(
+        135deg,
+        var(--primary),
+        var(--secondary)
+    );
+
+}
+
+#ending h2{
+
+    color:white;
+
+}
+
+#ending p{
+
+    max-width:700px;
+
+    margin:30px auto;
+
+    font-size:1.2rem;
+
+    line-height:1.8;
+
+}
+
+
+/*=====================================================
+FOOTER
+=====================================================*/
+
+footer{
+
+    padding:30px;
+
+    text-align:center;
+
+    background:#222;
+
+    color:white;
+
+}
+
+
+/*=====================================================
+LIGHTBOX
+=====================================================*/
+
+#lightbox{
+
+    position:fixed;
+
+    inset:0;
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:rgba(0,0,0,.92);
+
+    z-index:9999;
+
+}
+
+#lightbox.show{
+
+    display:flex;
+
+}
+
+#lightboxImage{
+
+    max-width:90%;
+
+    max-height:90vh;
+
+    border-radius:15px;
+
+}
+
+#closeLightbox{
+
+    position:absolute;
+
+    top:30px;
+
+    right:40px;
+
+    font-size:45px;
+
+    color:white;
+
+    cursor:pointer;
+
+}

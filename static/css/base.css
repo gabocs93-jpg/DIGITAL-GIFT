@@ -1,0 +1,135 @@
+/*=====================================================
+DIGITAL GIFT PRO
+base.css
+=====================================================*/
+
+/*=========================
+VARIABLES
+=========================*/
+
+:root{
+
+    --primary:#ff4d6d;
+    --secondary:#ff758f;
+
+    --background:#fff5f7;
+
+    --white:#ffffff;
+
+    --dark:#2d2d2d;
+
+    --gray:#777777;
+
+    --shadow:0 15px 40px rgba(0,0,0,.15);
+
+    --radius:18px;
+
+    --transition:.35s ease;
+
+}
+
+/*=========================
+RESET
+=========================*/
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:var(--background);
+
+    color:var(--dark);
+
+    overflow-x:hidden;
+
+}
+
+/*=========================
+IMÁGENES
+=========================*/
+
+img{
+
+    display:block;
+
+    max-width:100%;
+
+}
+
+/*=========================
+ENLACES
+=========================*/
+
+a{
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+/*=========================
+LISTAS
+=========================*/
+
+ul{
+
+    list-style:none;
+
+}
+
+/*=========================
+BOTONES
+=========================*/
+
+button{
+
+    border:none;
+
+    outline:none;
+
+    cursor:pointer;
+
+    font-family:inherit;
+
+}
+
+/*=========================
+SCROLLBAR
+=========================*/
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--primary);
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#f2f2f2;
+
+}

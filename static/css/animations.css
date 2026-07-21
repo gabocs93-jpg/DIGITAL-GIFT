@@ -1,0 +1,458 @@
+/*==================================================
+DIGITAL GIFT PRO
+animations.css
+Versión 1.0
+==================================================*/
+
+
+/*==================================================
+FADE IN
+==================================================*/
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+    }
+
+    to{
+
+        opacity:1;
+
+    }
+
+}
+
+
+
+/*==================================================
+FADE UP
+==================================================*/
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+
+/*==================================================
+FADE DOWN
+==================================================*/
+
+@keyframes fadeDown{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(-60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+
+/*==================================================
+ZOOM IN
+==================================================*/
+
+@keyframes zoomIn{
+
+    from{
+
+        opacity:0;
+
+        transform:scale(.8);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+}
+
+
+
+/*==================================================
+FLOAT
+==================================================*/
+
+@keyframes floating{
+
+    0%{
+
+        transform:translateY(0px);
+
+    }
+
+    50%{
+
+        transform:translateY(-12px);
+
+    }
+
+    100%{
+
+        transform:translateY(0px);
+
+    }
+
+}
+
+
+
+/*==================================================
+PULSE
+==================================================*/
+
+@keyframes pulse{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.08);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+
+
+/*==================================================
+ROTATE
+==================================================*/
+
+@keyframes rotate{
+
+    from{
+
+        transform:rotate(0deg);
+
+    }
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+
+
+/*==================================================
+HEART BEAT
+==================================================*/
+
+@keyframes heartbeat{
+
+    0%{
+
+        transform:scale(1) rotate(45deg);
+
+    }
+
+    25%{
+
+        transform:scale(1.15) rotate(45deg);
+
+    }
+
+    50%{
+
+        transform:scale(1) rotate(45deg);
+
+    }
+
+    75%{
+
+        transform:scale(1.15) rotate(45deg);
+
+    }
+
+    100%{
+
+        transform:scale(1) rotate(45deg);
+
+    }
+
+}
+
+
+
+/*==================================================
+GRADIENT
+==================================================*/
+
+@keyframes gradientMove{
+
+    0%{
+
+        background-position:0% 50%;
+
+    }
+
+    50%{
+
+        background-position:100% 50%;
+
+    }
+
+    100%{
+
+        background-position:0% 50%;
+
+    }
+
+}
+
+
+
+/*==================================================
+BRILLO
+==================================================*/
+
+@keyframes shine{
+
+    from{
+
+        left:-100%;
+
+    }
+
+    to{
+
+        left:120%;
+
+    }
+
+}
+
+
+
+/*==================================================
+CLASES REUTILIZABLES
+==================================================*/
+
+.fade-in{
+
+    animation:fadeIn 1s ease forwards;
+
+}
+
+.fade-up{
+
+    animation:fadeUp .9s ease forwards;
+
+}
+
+.fade-down{
+
+    animation:fadeDown .9s ease forwards;
+
+}
+
+.zoom-in{
+
+    animation:zoomIn .8s ease forwards;
+
+}
+
+.floating{
+
+    animation:floating 3s ease-in-out infinite;
+
+}
+
+.pulse{
+
+    animation:pulse 2s infinite;
+
+}
+
+.rotate{
+
+    animation:rotate 12s linear infinite;
+
+}
+
+
+
+/*==================================================
+LOADER
+==================================================*/
+
+.loader-heart{
+
+    animation:heartbeat 1s infinite;
+
+}
+
+
+
+/*==================================================
+BOTONES
+==================================================*/
+
+#openGift,
+
+#shareGift{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+#openGift::before,
+
+#shareGift::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-120%;
+
+    width:60px;
+
+    height:100%;
+
+    background:rgba(255,255,255,.45);
+
+    transform:skew(-25deg);
+
+}
+
+#openGift:hover::before,
+
+#shareGift:hover::before{
+
+    animation:shine .8s;
+
+}
+
+
+
+/*==================================================
+HERO
+==================================================*/
+
+.hero-content h1{
+
+    animation:fadeDown 1.2s;
+
+}
+
+.hero-content p{
+
+    animation:fadeUp 1.4s;
+
+}
+
+.hero-content button{
+
+    animation:zoomIn 1.6s;
+
+}
+
+
+
+/*==================================================
+TÍTULOS
+==================================================*/
+
+section h2{
+
+    animation:fadeUp 1s;
+
+}
+
+
+
+/*==================================================
+GALERÍA
+==================================================*/
+
+#galleryGrid img{
+
+    transition:.4s;
+
+}
+
+#galleryGrid img:hover{
+
+    transform:scale(1.05);
+
+}
+
+
+
+/*==================================================
+VIDEO
+==================================================*/
+
+#giftVideo{
+
+    animation:zoomIn 1.2s;
+
+}
+
+
+
+/*==================================================
+FINAL
+==================================================*/
+
+#ending{
+
+    background-size:300% 300%;
+
+    animation:gradientMove 8s ease infinite;
+
+}

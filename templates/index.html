@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Digital Gift Pro</title>
+
+    <meta name="description" content="Un regalo digital inolvidable.">
+
+    <link rel="icon" href="assets/icons/favicon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/effects.css"> 
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <!-- ========================= -->
+    <!-- LOADER -->
+    <!-- ========================= -->
+
+    <div id="loader">
+
+        <div class="loader-heart"></div>
+
+        <p>Cargando una sorpresa...</p>
+
+    </div>
+
+    <!-- ========================= -->
+    <!-- HERO -->
+    <!-- ========================= -->
+
+    <header id="hero">
+
+        <div class="overlay"></div>
+
+        <div class="hero-content">
+
+            <h1 id="giftTitle"></h1>
+
+            <p id="giftSubtitle"></p>
+
+            <button id="openGift">
+                Abrir mi regalo ❤️
+            </button>
+
+        </div>
+
+    </header>
+
+    <!-- ========================= -->
+    <!-- CARTA -->
+    <!-- ========================= -->
+
+    <section id="letter">
+
+        <div class="container">
+
+            <h2>Una carta para ti</h2>
+
+            <p id="giftMessage"></p>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- GALERÍA -->
+    <!-- ========================= -->
+
+    <section id="gallery">
+
+        <div class="container">
+
+            <h2>Nuestros recuerdos</h2>
+
+            <div id="galleryGrid"></div>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- TIMELINE -->
+    <!-- ========================= -->
+
+    <section id="timeline">
+
+        <div class="container">
+
+            <h2>Nuestra historia</h2>
+
+            <div id="timelineContainer"></div>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- CONTADOR -->
+    <!-- ========================= -->
+
+    <section id="counter">
+
+        <div class="container">
+
+            <h2>Tiempo juntos</h2>
+
+            <div id="countdown"></div>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- VIDEO -->
+    <!-- ========================= -->
+
+    <section id="videoSection">
+
+        <div class="container">
+
+            <h2>Un video especial</h2>
+
+            <video
+                id="giftVideo"
+                controls
+                preload="metadata">
+            </video>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- FINAL -->
+    <!-- ========================= -->
+
+    <section id="ending">
+
+        <div class="container">
+
+            <h2 id="endingTitle">
+                Gracias por formar parte de mi vida ❤️
+            </h2>
+
+            <p id="endingMessage"></p>
+
+            <button id="shareGift">
+                Compartir este regalo
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- FOOTER -->
+    <!-- ========================= -->
+
+    <footer>
+
+        <p>
+            Digital Gift Pro © 2026
+        </p>
+
+    </footer>
+
+    <!-- ========================= -->
+    <!-- AUDIO -->
+    <!-- ========================= -->
+
+    <audio id="backgroundMusic"></audio>
+
+    <!-- ========================= -->
+    <!-- LIGHTBOX -->
+    <!-- ========================= -->
+
+    <div id="lightbox" class="hidden">
+
+        <span id="closeLightbox">&times;</span>
+
+        <img id="lightboxImage" alt="Imagen ampliada">
+
+    </div>
+
+    <!-- ========================= -->
+    <!-- JAVASCRIPT -->
+    <!-- ========================= -->
+
+    <script src="config.js"></script>
+
+    <script src="js/app.js"></script>
+
+    <script src="js/gallery.js"></script>
+
+    <script src="js/timeline.js"></script>
+
+    <script src="js/music.js"></script>
+
+    <script src="js/counter.js"></script>
+
+</body>
+
+</html>
